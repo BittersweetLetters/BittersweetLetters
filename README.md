@@ -7,6 +7,8 @@
 
 cool drawing my friend made for me!
 ---
+My old user was Xylerrr! now is BittersweetLetters!
+
 (MOSTLY on this next days i might have dni or dniuf cuz problems irl have been getting worse and im not very comfortable talking to others rn. Please dont force me to int.)
 
 Fandom INT and C+H 🥺 (Unless stated otherwise) im very friendly ok.
