@@ -53,15 +53,12 @@ epileptic ;-;
 
 I sleep talk wowow
 
+I can be online between 12 and 4 am... idk why
+
 Check Strawpage and sign ATA if ur a very cool person C:
 
 Fandom INT/C+H/BMF freely!
 
 ---
 
-**Basic DNI**
---
-
- Adults IWEC 
--
- 
+DNI list will be added soon on strawpage or pronouns, idk which to choose ok.
